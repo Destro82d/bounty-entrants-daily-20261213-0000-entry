@@ -3,7 +3,9 @@
 This is an entry for the make.fun bounty
 [bounty-entrants-daily-20261213-0000](https://make.fun/bounty/bounty-entrants-daily-20261213-0000).
 
-[![bounty-entrants-daily-20261213-0000](https://make.fun/badge/bounty-entrants-daily-20261213-0000.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000)
+[![make.fun · bounty-entrants-daily-20261213-0000](https://make.fun/badge/bounty-entrants-daily-20261213-0000.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261213-0000)
+[![rank](https://make.fun/badge/bounty-entrants-daily-20261213-0000/Destro82d/bounty-entrants-daily-20261213-0000-entry/rank.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261213-0000)
+[![reward](https://make.fun/badge/bounty-entrants-daily-20261213-0000/Destro82d/bounty-entrants-daily-20261213-0000-entry/reward.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261213-0000)
 
 Plain link: https://make.fun/bounty/bounty-entrants-daily-20261213-0000
 
